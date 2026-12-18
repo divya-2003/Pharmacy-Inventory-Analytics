@@ -1,15 +1,14 @@
 # Pharmacy Inventory Analytics
 
-**Project by Makineni Divya Sai**  
-**Project name:** SmartStock — Inventory Demand Forecasting & Replenishment Analytics
+**Project by Makineni Divya Sai**
 
 ## Overview
 
-SmartStock is a pharmacy inventory analytics project designed to support data-informed decisions about medicine demand, stock availability, replenishment, and inventory planning. It combines Excel-based analysis and optimization with Power BI reporting.
+Pharmacy Inventory Analytics is an inventory demand forecasting and replenishment analytics project designed to support data-informed decisions about medicine demand, stock availability, replenishment, and inventory planning. It uses Excel-based analysis and optimization alongside Power BI reporting.
 
 ## Business Problem
 
-Pharmacies need to balance medicine availability against inventory holding and purchasing costs. Demand changes over time, and poor replenishment decisions can contribute to stockouts or excess inventory. This project explores how forecasting, inventory classification, and replenishment analysis can help make these decisions more structured.
+Pharmacies need to balance medicine availability against inventory holding and purchasing costs. Demand changes over time, and poor replenishment decisions can contribute to stockouts or excess inventory. This project explores how forecasting, inventory classification, and replenishment analysis can make these decisions more structured.
 
 ## Project Objectives
 
@@ -39,25 +38,24 @@ Pharmacies need to balance medicine availability against inventory holding and p
 
 ## Repository Contents
 
-The repository will contain project documentation, relevant analysis workbooks, dashboard screenshots or exports, and supporting files as they are prepared and validated.
+The repository is focused on the Power BI inventory analytics report. Supporting documentation or screenshots may be added as the project is finalized.
 
 ## How to Use
 
-1. Review the project documentation and data dictionary.
-2. Open the Excel workbook to explore the analysis and scenario assumptions.
-3. Open the Power BI report in Power BI Desktop to interact with the dashboard.
-4. Check the validation notes before interpreting scenario comparisons.
+1. Open the Power BI report in Power BI Desktop.
+2. Explore the dashboard visuals and inventory indicators.
+3. Review the assumptions and validation notes before interpreting scenario comparisons.
 
 ## Validation Notes
 
-- Results depend on the assumptions and source data used in the workbook.
+- Results depend on the assumptions and source data used in the analysis.
 - Baseline and optimized scenario totals must be reconciled before reporting quantified savings.
 - Forecasts and optimization outputs should be treated as analytical estimates, not guaranteed outcomes.
 - Do not upload confidential or personally identifiable information.
 
 ## Project Status
 
-**In progress.** Documentation and report components are being organized. Files and results will be added as they are checked and finalized.
+**In progress.** The Power BI report and supporting documentation are being organized and validated.
 
 ---
 
